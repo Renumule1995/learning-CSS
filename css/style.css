@@ -1,3 +1,47 @@
-h3{
+.heading{
     color: blue;
+    font-size:30px;
 }
+.headingbg{
+    background-color:blueviolet
+    
+}
+.heading4{
+    color:azure;
+    font-size:60px;
+    background-color:blue;
+}
+#h4{
+    color:red;
+}
+.t_transform_uppercase{
+    text-transform:uppercase;
+}
+.t_transform_uppercase{
+    text-transform:lowercase;
+}
+.t_transform_uppercase{
+    text-transform:capitalize;
+}
+.t_d_overline{
+    text-decoration: overline;
+}
+.t_d_underline{
+    text-decoration: underline;
+}
+.t_d_decor {
+    text-decoration: underline line-through overline;
+}
+.t_shadow1{
+    font_size 80px;
+    color:brown;
+    text-shadow: 6px 8px 10px gray;
+
+}
+.t_shadow2{
+    font_size 80px;
+    color:green;
+    text-shadow:  5px 2px 5px gray;
+
+}
+
