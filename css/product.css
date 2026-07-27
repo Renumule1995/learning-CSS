@@ -1,3 +1,11 @@
 h1{
-    color:brown;
+    color:green;
+}
+h2{
+    color:blue;
+}
+.t_shadow1{
+    font_size 100px;
+    color:red;
+    text-shadow: 5px 5px 8px green;
 }

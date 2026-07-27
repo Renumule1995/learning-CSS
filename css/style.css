@@ -1,4 +1,4 @@
-.heading{
+ .heading{
     color: blue;
     font-size:30px;
 }
@@ -44,4 +44,67 @@
     text-shadow:  5px 2px 5px gray;
 
 }
+.t_indent{
+    text-indent:180px;
+    color:black;
+    font-size: 50px;
+    background-color:blueviolet;
+}
+.t_line_hight{
+    line-hight:26px;
+}
+.t_letter_space{
+    line-spacing:40px;
+}
+
+.t_word_space{
+    word-spacing:50px
+}
+.f_family2{
+    font-family: cursive;
+}
+.f_family1{
+    font-family: monospace;
+}
+.t_shadow_Renuka{
+    text-shadow: 5px 7px 10px red;
+}
+
+.b_shadow{
+    box-shadow:8px 10px 10px gray;
+    width:200px;
+}
+.b_shadow{
+    box-shadow:8px 10px 10px blue;
+    width:200px;
+}
+.b_shadow{
+    box-shadow:8px 10px 10px blueviolet;
+    width:200px;
+}
+.d_shadow{
+
+   filter:drop-shadow( 10px 10px 10px red);
+   width:200px;
+}
+.b_properties{
+    border:2px solid yellow;
+    width:500px;
+}
+.b_properties{
+    width:200px;
+    border:20px solid yellow;
+    border-top-color:blue;
+    bordor-bottom-color:gray;
+    bordor-left-color:orange;
+}
+.b_properties2{
+    border: 8px solid green;
+    /* border-radius:30px */
+    /* border-top-left-radius:40px */
+} 
+
+
+
+
 
