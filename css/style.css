@@ -208,15 +208,125 @@
     justify-content: center;
 }
 .flex-container{
-    justify-content: space-around;
+    justify-content: space-evenly;
     display:flex;
     flex-direction: row;
     gap: 10px;
 }
 
 
+   /* background images and color */
+
+.bgimage{
+    /* bacground-color,image */
+    background-image:url("../images/nature.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+ 
+.heading_1{
+    font-size:70px;
+    text-align:center;
+    padding:40px;
+
+}
+
+.para_1{
+    color:white;
+    margin: 140px 90px 0px 90px;
+    font-size:30px;
+}
 
 
+/* pesduo classes */
+
+h1:hover{
+    color:red;
+    background-color:white;
+    font-size: 100px;
+    text-shadow:5px 8px 4px  yellow;
+
+}
+.heading_active:active{
+    color:blueviolet;
+    font-size: 60px;
+    cursor:pointer;
+}
+input:focus{
+    border:10px solid blue;
+    background-color: black;
+    color:white;
+}
+
+a:visited{
+    color:green;
+}
+p::first-letter{
+    color:red;
+    font-size: 50px;
+
+}
+p::first-line{
+    color:goldenrod;
+} 
+::selection{
+    color:blue;
+    background-color:yellow;
+}
+h3:hover{
+    color: orangered;
+
+}
+    
+
+
+/* transform_transition */
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-left:10px;
+    padding-top:50px;
+
+}
+.box{
+    background-color:darkviolet;
+    color:white;
+    border-radius:20px;
+    height:200px;
+    width:200px;
+    font-size:30px;
+    margin:30px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border: 3px solid red;
+    transition:transform 5s ease-in;
+
+
+}
+.box_1:hover{
+    transform:translate(125px,125px);
+}
+.box_2:hover{
+    transform:translateX(200px);
+}
+.box_3:hover{
+    transform:translateY(200px);
+}
+.box_4:hover{
+    transform:rotate(360deg);
+    background-color:yellow;
+}
+.box_5:hover{
+    transform:skew(100deg);
+}
+.box_6:hover{
+    transform:scale(5);
+}
+
+ 
 
 
 
