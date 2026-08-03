@@ -212,7 +212,7 @@
     display:flex;
     flex-direction: row;
     gap: 10px;
-}
+} 
 
 
    /* background images and color */
@@ -325,7 +325,27 @@ h3:hover{
 .box_6:hover{
     transform:scale(5);
 }
-
+ /* Animation */
+ 
+ #s_animation{
+    background-color:orchid;
+    width: 150px;
+    height: 150px;
+    position:relative;
+    animation-name:movingbox;
+    animation-duration:10s;
+    animation-iteration-count:infinite;
+    animation-delay:5s;
+ }
+ @keyframes movingbox{
+    
+    0%{background-color:lime ;left:0px;top:0px}
+    25%{background-color:red;left:300px;top:0px;}
+    50%{background-color:blue;left:300px;top :300px;}
+    75%{background-color:green;left:0px;top:300px;}
+    100%{background-color:yellow;left:0px;top:0px;}
+ 
+ }
  
 
 

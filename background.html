@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .linear{
+            height: 300px;
+            background: linear-gradient( orange,white,green);
+        }
+        h1{
+            color: blue;
+            text-align:center;
+            padding-top:100px;
+        }
+        .radial{
+            height:600px;
+            background:linear-gradient( 
+                circle at center,left top,ellipse,black,red,white,yellow );
+        }
+        .r_image{
+            display:block;
+            margin:0 auto;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+
+
+        }
+        .conic{
+            height:300px;
+            background:conic-gradient(
+                from 90deg,
+                red,
+                orange,
+                yellow,
+                green,
+                blue,
+                indigo,
+                violet
+
+            );
+        }
+        .donut{
+            height:300px;
+            width:300px;
+            border-radius: 50%;
+            background:conic-gradient(red,blue,yellow,black);
+            mask:radial-gradient(circle 60px,transparent 60px,black 41px);
+
+        }
+    </style>
+</head>
+<body>
+    <div class="donut"></div>
+    <div class="conic"></div>
+    <div class="radial"></div>
+    <div class="linear">
+        <h1> I Love India </h1>
+        <img class="r_image" src="images/iceland.jpg"alt="nature"/>
+    </div>
+</body>
+</html>

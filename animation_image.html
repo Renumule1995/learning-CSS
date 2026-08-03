@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Animation images</title>
+    <style>
+     .bgimage{
+    width: 100%;
+    height: 100vh;              /* Full screen */
+    background-image: url("./images/nature.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+}
+
+
+         #s_animation{
+    width: 300px;
+    height: 300px;
+    position:relative;
+    animation-name:movingbox;
+    animation-duration:10s;
+    animation-iteration-count:infinite;
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    border:5px solid green;
+    box-shadow: 0 0 15px skyblue;
+  }
+  @keyframes movingbox{
+    
+    0%{background-image: url(./images/iceland.jpg);left:0px;top:0px}
+    25%{background-image:url(./images/beautiful-girl.jpg);left:300px;top:0px;}
+    50%{background-image:url(./images/beachimage.jpg);left:300px;top :300px;}
+    75%{background-image:url(./images/waterfall.jpg);left:0px;top:300px;}
+    100%{background-image:url(./images/House.jpg);left:0px;top:0px;}
+ 
+ }
+ 
+
+    </style>
+</head>
+<body> 
+     <div class="bgimage">
+     <div id="s_animation"></div>
+
+     </div>
+    
+    
+</body>
+</html>
